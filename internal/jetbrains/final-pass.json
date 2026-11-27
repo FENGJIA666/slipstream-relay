@@ -1,0 +1,252 @@
+{
+  "product": "IntelliJ IDEA",
+  "version": "2024.3.5",
+  "build": "243.26053.27",
+  "snapshot_sha256": {
+    "index.html": "662ea61acd09b2d2343ad2f6e5e8a144ecbd8e2a6b584ecbb81a6d1a792ebba3",
+    "style.css": "a771f20b4afab862b05be6b5d80d42cd7c88f7f5d9e6e631f15da2ed224348ca",
+    "scenery.js": "1a764c1c72730d96d731c626162e02f3cd2dc0fca557cc3f6b1396a05ccaaf80",
+    "game.js": "cebaef67e56da5df758ad5918e6aa0f9e517b07dc1e1655e1e682752f6717165"
+  },
+  "exit_code": 0,
+  "analysed_source_log": [
+    "分析代码 …/game.js",
+    "分析代码 …/style.css",
+    "分析代码 …/index.html",
+    "分析代码 …/scenery.js"
+  ],
+  "findings": [
+    {
+      "rule": "CssNoGenericFontName",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 23,
+      "highlight": "font-family: var(--ui)",
+      "message": "字体属性 font-family 没有通用默认值 #loc"
+    },
+    {
+      "rule": "CssNoGenericFontName",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 136,
+      "highlight": "font-family: var(--mono)",
+      "message": "字体属性 font-family 没有通用默认值 #loc"
+    },
+    {
+      "rule": "CssNoGenericFontName",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 217,
+      "highlight": "font-family: var(--condensed)",
+      "message": "字体属性 font-family 没有通用默认值 #loc"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 135,
+      "highlight": ".board-eyebrow",
+      "message": "选择器 board-eyebrow 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 135,
+      "highlight": ".result-strip",
+      "message": "选择器 result-strip 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 135,
+      "highlight": ".split-header",
+      "message": "选择器 split-header 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 267,
+      "highlight": ".lit",
+      "message": "选择器 lit 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 271,
+      "highlight": ".here",
+      "message": "选择器 here 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 593,
+      "highlight": ".result-strip",
+      "message": "选择器 result-strip 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 605,
+      "highlight": ".result-desc",
+      "message": "选择器 result-desc 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 611,
+      "highlight": ".splits",
+      "message": "选择器 splits 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 625,
+      "highlight": ".split-header",
+      "message": "选择器 split-header 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 631,
+      "highlight": ".row-label",
+      "message": "选择器 row-label 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 639,
+      "highlight": ".pair-cell",
+      "message": "选择器 pair-cell 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 666,
+      "highlight": ".board-eyebrow",
+      "message": "选择器 board-eyebrow 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 876,
+      "highlight": ".splits",
+      "message": "选择器 splits 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 885,
+      "highlight": ".row-label",
+      "message": "选择器 row-label 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 889,
+      "highlight": ".split-header",
+      "message": "选择器 split-header 从未使用"
+    },
+    {
+      "rule": "CssUnusedSymbol",
+      "severity": "WARNING",
+      "file": "style.css",
+      "line": 893,
+      "highlight": ".result-desc",
+      "message": "选择器 result-desc 从未使用"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "style.css",
+      "line": 60,
+      "highlight": "topbar",
+      "message": "拼写错误: 在单词 'topbar' 中"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "style.css",
+      "line": 135,
+      "highlight": "labelrow",
+      "message": "拼写错误: 在单词 'labelrow' 中"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "style.css",
+      "line": 322,
+      "highlight": "labelrow",
+      "message": "拼写错误: 在单词 'labelrow' 中"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "style.css",
+      "line": 329,
+      "highlight": "labelrow",
+      "message": "拼写错误: 在单词 'labelrow' 中"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "style.css",
+      "line": 336,
+      "highlight": "labelrow",
+      "message": "拼写错误: 在单词 'labelrow' 中"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "style.css",
+      "line": 722,
+      "highlight": "topbar",
+      "message": "拼写错误: 在单词 'topbar' 中"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "style.css",
+      "line": 832,
+      "highlight": "labelrow",
+      "message": "拼写错误: 在单词 'labelrow' 中"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "index.html",
+      "line": 14,
+      "highlight": "topbar",
+      "message": "拼写错误: 在单词 'topbar' 中"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "index.html",
+      "line": 21,
+      "highlight": "wingcraft",
+      "message": "拼写错误: 在单词 'wingcraft' 中"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "index.html",
+      "line": 34,
+      "highlight": "labelrow",
+      "message": "拼写错误: 在单词 'labelrow' 中"
+    }
+  ]
+}

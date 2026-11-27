@@ -1,0 +1,83 @@
+{
+  "product": "IntelliJ IDEA",
+  "version": "2024.3.5",
+  "build": "243.26053.27",
+  "snapshot_sha256": {
+    "index.html": "a1dbb54389f82611cbec9252f42dc2b34550c013cddec8f17cda9d911274609f",
+    "style.css": "f27ac92a6d3f7c475eeab16f9ed0256292573db78e7a7d9f1c956757d0779958",
+    "scenery.js": "81c9534e48405b84bb98b86c238b136433ca16f7f08899e5c280210dba5134df",
+    "game.js": "24b9f7523fbccbd2953fdc696b18a244bd4a444f1f7c52e073a859720c3f38d2"
+  },
+  "exit_code": 0,
+  "analysed_source_log": [
+    "分析代码 …/game.js",
+    "分析代码 …/index.html",
+    "分析代码 …/scenery.js"
+  ],
+  "findings": [
+    {
+      "rule": "JSJQueryEfficiency",
+      "severity": "WARNING",
+      "file": "game.js",
+      "line": 86,
+      "highlight": "$('sound')",
+      "message": "重复的 jQuery 选择器"
+    },
+    {
+      "rule": "JSJQueryEfficiency",
+      "severity": "WARNING",
+      "file": "game.js",
+      "line": 88,
+      "highlight": "$('sound')",
+      "message": "重复的 jQuery 选择器"
+    },
+    {
+      "rule": "JSJQueryEfficiency",
+      "severity": "WARNING",
+      "file": "game.js",
+      "line": 88,
+      "highlight": "$('sound')",
+      "message": "重复的 jQuery 选择器"
+    },
+    {
+      "rule": "JSJQueryEfficiency",
+      "severity": "WARNING",
+      "file": "game.js",
+      "line": 108,
+      "highlight": "$('ghost')",
+      "message": "重复的 jQuery 选择器"
+    },
+    {
+      "rule": "JSUnresolvedReference",
+      "severity": "WEAK WARNING",
+      "file": "game.js",
+      "line": 87,
+      "highlight": "webkitAudioContext",
+      "message": "未解析的变量 webkitAudioContext #loc"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "index.html",
+      "line": 14,
+      "highlight": "topbar",
+      "message": "拼写错误: 在单词 'topbar' 中"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "index.html",
+      "line": 21,
+      "highlight": "wingcraft",
+      "message": "拼写错误: 在单词 'wingcraft' 中"
+    },
+    {
+      "rule": "SpellCheckingInspection",
+      "severity": "TYPO",
+      "file": "index.html",
+      "line": 34,
+      "highlight": "labelrow",
+      "message": "拼写错误: 在单词 'labelrow' 中"
+    }
+  ]
+}

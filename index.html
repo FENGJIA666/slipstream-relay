@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080f18">
+  <title>Slipstream Relay — Night Circuit</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="scenery.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+<div id="app" data-state="ready" data-gate="1">
+  <header class="topbar">
+    <div class="brand"><span class="wings" aria-hidden="true"><i></i><i></i><i></i></span> SLIPSTREAM <strong>RELAY</strong></div>
+    <nav><button type="button" id="sound" aria-pressed="false">Sound off</button><a id="board-link" href="?board=1" target="_blank" rel="noopener">Booth board <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="cockpit">
+    <div class="frame-heading"><span><i class="lamp"></i> NIGHT CIRCUIT</span><span id="station">RELAY STATION &nbsp;/&nbsp; 01</span></div>
+    <section class="flight-frame" aria-label="Flight deck">
+      <canvas id="scene" aria-label="An original wingcraft flying through luminous gates above an alpine night circuit"></canvas>
+      <div class="scene-shade"></div>
+      <div class="scene-copy" id="intro">
+        <div class="kicker"><span></span> TWO-PILOT ARCADE</div>
+        <h1>SLIPSTREAM<br><em>RELAY</em></h1>
+        <p>Fly five gates. Leave a ghost for the next pilot. <br>Build a better run together.</p>
+      </div>
+      <div id="fly-caption" hidden><span class="kicker" id="gate-tag"></span><h2 id="gate-title"></h2><p id="last-hit"></p></div>
+      <div class="scene-nav"><span class="scene-counter" id="scene-counter">ROUTE 01 / 05 GATES</span><div class="pips" id="pips" aria-hidden="true"></div></div>
+      <div id="flight-telemetry" aria-hidden="true"><span>SKYWAY &nbsp; / &nbsp; SECTOR N</span><b>035° NE</b></div>
+    </section>
+    <div class="console">
+      <section class="controls">
+        <div class="labelrow"><h2 id="control-title">Flight controls</h2><span id="control-meta">01 / 05</span></div>
+        <p id="instruction">Time your ignition as the white needle crosses the mint target.</p>
+        <div id="timing" role="img" aria-label="Timing track with a white needle and mint target">
+          <i class="rail-line"></i><i id="target"></i><i id="ghost" hidden></i><i id="needle"></i>
+        </div>
+        <div class="legend"><span><i class="mark-mint"></i> Target</span><span><i class="mark-white"></i> Needle</span><span id="ghost-key" hidden><i class="mark-gold"></i> Previous pilot</span></div>
+      </section>
+      <section class="launch">
+        <div class="score-strip"><div><span>FLIGHT SCORE</span><strong id="run-score">000</strong></div><div><span>PAIR SCORE</span><strong id="crew-score">—</strong></div></div>
+        <button id="action" type="button"><span id="action-label">Launch flight</span><b aria-hidden="true">↗</b></button>
+        <div class="key-hint">PRESS <kbd>SPACE</kbd> OR TAP THE BUTTON</div>
+      </section>
+    </div>
+    <section id="results" hidden aria-live="polite"></section>
+    <p id="announcer" class="sr-only" aria-live="polite"></p>
+  </main>
+  <main id="board" hidden>
+    <div class="frame-heading"><span><i class="lamp"></i> LOCAL BROADCAST</span><span id="board-date">TODAY</span></div>
+    <div class="board-title"><div class="kicker"><span></span> NIGHT CIRCUIT</div><h1>BOOTH <em>BOARD</em></h1></div>
+    <div class="board-grid">
+      <section class="broadcast" id="live-flight"></section>
+      <section class="ranking"><h2>Today’s flight leaderboard</h2><ol id="rank-list"></ol></section>
+    </div>
+    <div id="pair-record"></div>
+  </main>
+  <footer><span>SLIPSTREAM RELAY</span><span>LOCAL FLIGHT DECK &nbsp; / &nbsp; NIGHT CIRCUIT</span></footer>
+</div>
+</body>
+</html>

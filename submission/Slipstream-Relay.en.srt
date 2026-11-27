@@ -1,0 +1,91 @@
+1
+00:00:00,250 --> 00:00:01,637
+Watch the gold diamond.
+
+2
+00:00:01,887 --> 00:00:03,444
+The fan ahead of you put it there.
+
+3
+00:00:03,694 --> 00:00:05,337
+Welcome to Slipstream Relay.
+
+4
+00:00:06,130 --> 00:00:09,970
+We built it for a Cloud9 event booth. Five gates, one button.
+
+5
+00:00:11,370 --> 00:00:15,594
+As the needle sweeps across the rail, press Space when it reaches the mint target.
+
+6
+00:00:16,994 --> 00:00:19,213
+The closer the hit, the more points you earn.
+
+7
+00:00:20,613 --> 00:00:22,511
+A perfect gate is worth a hundred.
+
+8
+00:00:24,730 --> 00:00:25,861
+Now for the handoff.
+
+9
+00:00:27,130 --> 00:00:29,583
+The second pilot flies the same five gates.
+
+10
+00:00:30,880 --> 00:00:32,501
+There’s the gold diamond again.
+
+11
+00:00:33,480 --> 00:00:35,656
+That’s where the first pilot pressed on this gate.
+
+12
+00:00:37,780 --> 00:00:39,252
+Let’s see who lands closer.
+
+13
+00:00:41,030 --> 00:00:42,417
+Blue Hour is in the books.
+
+14
+00:00:46,080 --> 00:00:48,235
+And here comes the final gate, Zenith!
+
+15
+00:00:50,810 --> 00:00:54,138
+Here’s the twist. Both pilots contribute to the pair score.
+
+16
+00:00:54,608 --> 00:00:56,827
+The game keeps the stronger hit at each gate.
+
+17
+00:00:57,297 --> 00:01:00,390
+Look at Blue Hour. A 69 becomes an 84.
+
+18
+00:01:00,860 --> 00:01:04,487
+That one press lifts the pair from 405 to 420.
+
+19
+00:01:06,450 --> 00:01:10,503
+On the booth’s second screen, the local leaderboard keeps the crowd in the race.
+
+20
+00:01:13,330 --> 00:01:17,853
+We used IntelliJ IDEA’s code inspections to streamline the moving needle.
+
+21
+00:01:18,773 --> 00:01:22,080
+One cached element now handles every animation frame.
+
+22
+00:01:22,930 --> 00:01:24,658
+One more fan, one more flight.
+
+23
+00:01:25,523 --> 00:01:26,760
+Which gate will you take?
